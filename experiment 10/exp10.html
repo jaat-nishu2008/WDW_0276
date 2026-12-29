@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu a, .actions a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .menu a:hover, .actions a:hover {
+            color: yellow;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 25px;
+        }
+
+        #check {
+            display: none;
+        }
+
+        @media screen and (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .menu {
+                display: none;
+                width: 100%;
+                text-align: center;
+            }
+
+            .menu a {
+                display: block;
+                padding: 10px;
+            }
+
+            #check:checked ~ .menu {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">ShopEase</div>
+
+        <input type="checkbox" id="check">
+
+        <label for="check" class="hamburger">
+            &#9776;
+        </label>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="actions">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+
+    </nav>
+
+    <h2>Welcome to ShopEase!</h2>
+    <p>Your one-stop destination for all shopping needs.</p>
+
+</body>
+</html>
